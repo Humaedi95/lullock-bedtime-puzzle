@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lullock — a bedtime puzzle</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="stage">
+  <canvas id="dial" width="1280" height="720" aria-label="Lullock moon dial: three rings to turn until the stars line up"></canvas>
+  <div class="controls" role="group" aria-label="Puzzle controls">
+    <button id="ring-1" type="button">Outer ring</button>
+    <button id="ring-2" type="button">Middle ring</button>
+    <button id="ring-3" type="button">Inner ring</button>
+    <button id="turn-left" type="button" aria-label="Turn ring left">◀</button>
+    <button id="turn-right" type="button" aria-label="Turn ring right">▶</button>
+    <button id="mute" type="button">Sound: on</button>
+  </div>
+  <p class="hint">← → turn the ring · Tab or 1/2/3 choose a ring · drag a ring to turn it · M mutes the sound. No score, no timer — just settle the stars, then breathe.</p>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

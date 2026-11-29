@@ -1,0 +1,71 @@
+/* Lullock — page chrome around the canvas. Calm, low contrast, and
+   readable as the scene dims: soft slate on deep night blue. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #10142a;
+  color: #c9cddf;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 16px;
+}
+
+#dial {
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 18px;
+  box-shadow: 0 0 60px rgba(0, 0, 0, 0.45);
+  touch-action: none;
+  cursor: grab;
+}
+
+#dial:active { cursor: grabbing; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.controls button {
+  background: #232a4a;
+  color: #d8d2b8;
+  border: 1px solid #4a5378;
+  border-radius: 999px;
+  padding: 9px 18px;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.controls button:hover { background: #2e3760; }
+
+.controls button.selected {
+  background: #3a4266;
+  border-color: #d8d2b8;
+}
+
+.controls button.done {
+  border-color: #f4d98a;
+  color: #f4d98a;
+}
+
+.hint {
+  margin: 0;
+  max-width: 720px;
+  text-align: center;
+  font-size: 15px;
+  font-style: italic;
+  color: #8f96b5;
+}
